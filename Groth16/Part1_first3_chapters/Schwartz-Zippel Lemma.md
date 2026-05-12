@@ -57,3 +57,18 @@ If f(42) = g(42), the lists are almost certainly equal
 The document gives a real example: if you're working with numbers up to 2²⁵⁴ (a gigantic number), and your polynomials have up to 1 million terms, the probability of being fooled is:
 1 / 10,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000
 That's basically zero. For comparison, atoms in the universe = about 10⁷⁸ to 10⁸².
+
+## How This is Used in ZK Proofs
+ZK (Zero-Knowledge) Proofs let you prove you know something WITHOUT revealing what it is.
+Example: Prove you know a secret password without showing the password.
+
+Here is how Schwartz-Zippel helps:
+
+Your secret computation (like solving a puzzle) gets turned into a polynomial
+The verifier picks a random point u (they keep it secret until the last moment)
+You (the prover) evaluate your polynomial at u and send just that ONE number
+The verifier checks if that number is correct
+
+Instead of sending your ENTIRE computation (which could be huge), you send just one number. That's the "succintness" mentioned in the document. The verifier can check in milliseconds what took you a lot of work to compute.
+The remaining challenge (which the document hints at) is: how does the verifier know you evaluated the polynomial honestly? That's what more advanced ZK techniques (like Quadratic Arithmetic Programs) solve.
+
