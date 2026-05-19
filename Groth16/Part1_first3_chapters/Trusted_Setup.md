@@ -1,4 +1,4 @@
-##### The problem we need to solve
+## The problem we need to solve
 After QAP, the verifier needs to check:
 A × B = C
 Where A, B, C are polynomials evaluated at a random point τ.
