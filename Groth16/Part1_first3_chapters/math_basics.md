@@ -80,7 +80,7 @@ a + p ≡ a (mod p)
 
 ---
 
-## 5. Additive Inverse ⚠️ Very Important
+## 5. Additive Inverse  Very Important
 
 ### Definition
 A number which gives 0 when added.
@@ -160,7 +160,7 @@ Inverse of 3 mod 7: 3^5 mod 7 = 5
 
 ---
 
-## 10. No Precision Loss ⚠️ Very Important for ZK
+## 10. No Precision Loss Very Important for ZK
 
 ### Normal Computers
 1/3 = 0.333333... (approximate)
@@ -183,7 +183,7 @@ Every number can be divided by 2.
 
 ---
 
-## 12. Important Property ⚠️ Very Important
+## 12. Important Property Very Important
 
 ### Rule
 a × b ≠ 0 (if both ≠ 0)
