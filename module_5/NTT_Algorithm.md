@@ -392,3 +392,4 @@ The final values match direct evaluation.
 5. **The result is $O(n \log n)$.** This is much faster than the straightforward $O(n^2)$ approach for large inputs.
 
 > **The simplest mental model:** NTT is like a divide-and-conquer algorithm. Rather than calculating every polynomial value independently, it splits the problem, calculates smaller pieces, and reuses those results to efficiently produce all the values.
+ 
